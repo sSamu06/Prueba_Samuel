@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<style>
+	*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	}
+
+	body {
+	font-family: Helvetica, sans-serif;
+	line-height: 1.6;
+	}
+	header {
+		background: #002940;
+		color: #FFFFFF;
+		padding: 20px;
+
+	}
+	section {
+
+		padding: 40px;
+		min-height: 200px;
+	}
+#inicio {
+		background:#E2E2E2;
+	}
+
+#servicios {
+		background:#CCC;
+	}
+
+#contacto {
+		background:#F4F4F4;
+	}
+
+footer {
+		background:#E2E2E2;
+		color:#FFFFF2;
+		text-align:center;
+	}
+
+</style>
+
+<title> Estructura HTML con secciones</title>
+</head>
+<body>
+<header>
+<h1>Mi página web</h1>
+
+<nav>
+	<ul>
+		<li><a href="#inicio">Inicio</a></li>
+		<li><a href="#servicios">Servicios</a></li>
+		<li><a href="#contacto">Contacto</a></li>
+	</ul>
+
+	<form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+</nav>
+
+
+</div>
+
+</header>
+
+<img src="imagen.jpg" class="card-img-top" alt="prueba de clase 1">
+
+<section id="inicio">
+<h2>Inicio</h2>
+<p>Bienvenido a mi página web bro</p>
+</section>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<p>Ofrecemos distintos servicios adaptados</p>
+<div class="card" style="width: 18rem;">
+  <img src="https://album.mediaset.es/eimg/2016/12/26/BT7bDDJqm1v9OMJZ8JbmB4.jpg" class="card-img-top" alt="servicios ofrecidos">
+  <div class="card-body">
+    <p class="card-text">Cualquier tipo de servicio</p>
+  </div>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Puedes ponerte en contacto conmigo a través del siguiente correo: correo@gmail.com</p>
+<div class="card">
+  <div class="card-header">
+    Redes Sociales
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Encuentra nuestras redes sociales</h5>
+    <p class="card-text">Pulsando el siguiente enlace accederás a nuestras RRSS</p>
+    <a href="https://www.instagram.com/" class="btn btn-primary">Redes</a>
+  </div>
+</div>
+</section>
+
+<img src="https://www.agilitypr.com/wp-content/uploads/2018/10/publicity-1.jpg" class="card-img-top" alt="prueba de clase 2">
+
+<footer>
+<p>2025 Samu</p>
+</footer>
+</body>
+</html>
+
